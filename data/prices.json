@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-30T14:30:21+00:00",
+  "generatedAt": "2026-12-01T04:54:10+00:00",
   "stations": {
     "dietzenbach": {
       "label": "Esso",
       "place": "Dietzenbach",
       "address": "Hauptstr. 7, 63128 Dietzenbach",
       "status": "open",
-      "e5": 1.899
+      "e5": 1.799
     },
     "bielefeld": {
       "label": "12. Mann",
       "place": "Bielefeld",
       "address": "Jakob-Kaiser-Str. 28, 33615 Bielefeld",
-      "status": "open",
-      "e5": 2.049
+      "status": "closed",
+      "e5": null
     }
   }
 }
