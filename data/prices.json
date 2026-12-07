@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T23:23:37+00:00",
+  "generatedAt": "2026-12-07T04:26:29+00:00",
   "stations": {
     "dietzenbach": {
       "label": "Esso",
       "place": "Dietzenbach",
       "address": "Hauptstr. 7, 63128 Dietzenbach",
-      "status": "closed",
-      "e5": null
+      "status": "open",
+      "e5": 1.829
     },
     "bielefeld": {
       "label": "12. Mann",
