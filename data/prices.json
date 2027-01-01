@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:39:07+00:00",
+  "generatedAt": "2027-01-01T21:50:17+00:00",
   "stations": {
     "dietzenbach": {
       "label": "Esso",
@@ -12,8 +12,8 @@
       "label": "12. Mann",
       "place": "Bielefeld",
       "address": "Jakob-Kaiser-Str. 28, 33615 Bielefeld",
-      "status": "open",
-      "e5": 2.019
+      "status": "closed",
+      "e5": null
     }
   }
 }
